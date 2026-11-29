@@ -1,0 +1,11 @@
+#!/bin/bash
+
+echo "===== System Check ====="
+echo "Hostname: $(hostname)"
+echo "Time: $(date)"
+
+echo "===== Memory ====="
+free -m
+
+echo "===== Disk ====="
+df -h
