@@ -9,3 +9,6 @@ free -m
 
 echo "===== Disk ====="
 df -h
+
+echo "===== CPU Load ====="
+uptime
