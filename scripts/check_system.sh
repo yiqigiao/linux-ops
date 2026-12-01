@@ -4,7 +4,7 @@ echo "===== System Check ====="
 echo "Hostname: $(hostname)"
 echo "Time: $(date)"
 
-echo "===== Memory ====="
+echo "===== Memory Check MASTER ====="
 free -m
 
 echo "===== Disk ====="
