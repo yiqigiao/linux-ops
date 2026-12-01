@@ -12,3 +12,6 @@ df -h
 
 echo "===== CPU Load ====="
 uptime
+
+echo "===== Process Count ====="
+ps -e --no-headers | wc -l
