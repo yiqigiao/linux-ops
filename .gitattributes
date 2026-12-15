@@ -1,0 +1,12 @@
+# Shell scripts must use LF
+*.sh text eol=lf
+
+# Python files must use LF
+*.py text eol=lf
+
+# Markdown files
+*.md text eol=lf
+
+# Git configuration files
+.gitattributes text eol=lf
+.gitignore text eol=lf
